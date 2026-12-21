@@ -1,0 +1,20 @@
+# Vivado, XSim and generated verification files
+/build/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.str
+*.vcd
+*.vvp
+*.bit
+*.dcp
+*.runs/
+*.sim/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+__pycache__/
+~$*.docx
