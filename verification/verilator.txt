@@ -1,0 +1,59 @@
+16 positions x 2 directions, 8 endpoint combinations
+PASS tb_border_det: 40 checks, 0 errors
+PASS tb_direction_reg: 5 checks, 0 errors
+4-bit counters: 15 -> 0 (wrap), 15 -> 15 (saturate)
+PASS tb_result_cnt: 39 checks, 0 errors
+LD0 -> LD15 -> LD0, both outward shifts blocked
+PASS tb_shift_reg: 36 checks, 0 errors
+Exact periods 4, 3, 15, 1, disable, retune, reset
+PASS tb_tick_gen: 43 checks, 0 errors
+LD15 and LD0 hold, counter increments on actual changes
+PASS tb_top_lab2: 5 checks, 0 errors
+Capture, hold, FF, zero, consecutive writes, reset
+PASS tb_result_reg: 14 checks, 0 errors
+Speed levels 0 -> 1 -> 2 -> 3 -> 3 -> 0
+PASS tb_speed_reg: 8 checks, 0 errors
+ROM: 25000000 20000000 12500000 10000000
+PASS tb_speed_rom: 5 checks, 0 errors
+Saved 01 while the live counter reached 04, level=3
+PASS tb_top_lab3: 4 checks, 0 errors
+t=12 ns IDLE in=000000 out=100000
+t=22 ns IDLE in=010000 out=100000
+t=32 ns RUN in=001000 out=010000
+t=42 ns RUN in=000010 out=011000
+t=52 ns RUN in=001011 out=010000
+t=62 ns REVERSE in=000001 out=000100
+t=72 ns RUN in=001000 out=010000
+t=82 ns RUN in=000010 out=011000
+t=92 ns RUN in=001000 out=010000
+t=102 ns REVERSE in=000000 out=000100
+t=112 ns RUN in=000010 out=011000
+t=122 ns RUN in=000001 out=010000
+t=132 ns RUN in=000011 out=010010
+t=142 ns RESULT in=001011 out=000001
+t=152 ns RESULT in=010000 out=000001
+t=162 ns INIT in=000000 out=100000
+t=172 ns RUN in=000010 out=011000
+t=182 ns RUN in=111111 out=100000
+t=192 ns IDLE in=010000 out=100000
+t=202 ns RUN in=000010 out=011000
+t=212 ns RUN in=000011 out=010010
+t=222 ns RESULT in=010100 out=100001
+PASS tb_game_fsm: 69 checks, 0 errors
+t=350 ns edge=1000 dir=1 level=1 period=8
+t=610 ns edge=0001 dir=0 level=2 period=5
+t=780 ns edge=1000 dir=1 level=3 period=4
+PASS tb_game_motion: 105 checks, 0 errors
+t=1760 ns TURN pos=8000 score=1 period=8
+t=2980 ns TURN pos=0001 score=2 period=5
+t=3050 ns TURN pos=0002 score=3 period=4
+t=3110 ns TURN pos=0001 score=4 period=4
+t=3750 ns RESULT pos=8000 score=4
+t=5720 ns restart, finish, new start and reset OK
+PASS tb_running_light: 934 checks, 0 errors
+All 256 binary scores decoded
+PASS tb_score_bcd: 512 checks, 0 errors
+t=1700 ns RESULT led=0001 score=1
+Debounce, long press, anodes, segments, decimal point, BTND and BTNC
+PASS tb_top_lab5: 25 checks, 0 errors
+Passed 15 testbenches.
